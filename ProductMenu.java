@@ -1,14 +1,11 @@
 package M3_Activity2;
 
-import java.util.List;
-import java.util.ArrayList;
 import java.util.Scanner;
 import java.util.HashSet;
 
 public class ProductMenu {
 
     public static void main(String[] args) {
-    //    ArrayList<String> products = new ArrayList<>();
         HashSet<String> products = new HashSet<>();
         products.add("Laptop");
 		products.add("Mouse");
